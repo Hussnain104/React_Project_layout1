@@ -1,38 +1,463 @@
-.App {
-  text-align: center;
+.icon {
+  font-size: 50px !important;
+  background: linear-gradient(45deg, #b3122f, #8b1e2d, #7a7a7a) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+.works{
+  background-color: #F3F4F6 !important;
+  padding-top: 120px !important;
+  padding-left: 10px !important;
+  padding-bottom: 70px !important;
+  margin-bottom: 60px !important;
+  border-radius: 30px !important;
+}
+.works img {
+  margin-left: 50px !important;
+}
+.choose{
+  background-color: white !important;
+  font-size: 25px !important;
+   font-weight: 300 !important; 
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif !important;
+   margin-bottom: 30px !important;
+   /* width: 100% !important; */
+  height: 100px !important;  
+}
+.link a{
+  text-decoration: none !important;
+  color: #7a7a7a !important;
+  font-size: 17px !important;
+}
+.link:hover{
+  text-decoration: underline !important;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+@media (max-width: 850px)  {
+  .c-1 {
+    flex-direction: column !important;
   }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+  .c-1 img{ 
+    margin-top: 30px;
+    margin-left: 40px !important;
+    width: 100% !important;
+    height: auto !important;
   }
-  to {
-    transform: rotate(360deg);
+  .c-1 p{
+    padding-right: 20px !important; 
+    margin-top: 50px !important;
   }
+  .c-1 button{
+    margin-bottom: 10px !important ;
+  }
+  .a-1{
+    margin: 0px !important;
+    flex-direction: column !important; 
+      align-items: center !important;
+  }
+  .a-1 button{
+    margin-left: 45px !important;
+  }
+  .a-1 h3{
+    font-size: 15px !important;
+    font-weight: bold !important;
+  }
+  .a-1 p{
+    font-size: 10px !important;
+   
+  }
+  .c-2{
+    flex-direction: column !important;
+    margin-left: 0px !important;
+  }
+  .div{
+    margin: 0px !important;
+    margin-top: 10px !important;
+    /* margin-left: 50px !important;
+    margin-top: 40px !important; */
+  }
+  
+  .c-3{
+    flex-direction: column !important;
+    margin-left: 0px !important;
+    align-items: center !important;
+    gap: 0px !important;
+    padding: 0px !important;
+    
+  }
+ 
+  .div-1{
+    margin-left: 0px !important;
+    /* margin-top: 40px !important; */
+  }
+  .c-4{
+    flex-direction: column !important;
+    margin-left: 0px !important;
+    margin-right: 10px !important;
+    /* align-items: center !important; */ 
+    padding-bottom: 0px !important;
+  }
+  .c-4 img{
+    margin-top: 30px !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0px !important;
+    /* margin-right:50px !important ; */
+  }
+  #output{
+    margin: 0px !important;
+    padding-top: 30px !important;
+    width: 100% !important;
+  }
+  .works{
+    padding-bottom: 10px !important;
+  }
+  .c-5{
+    flex-direction: column-reverse !important;
+    /* margin-left: 0px !important;
+    margin-right: 10px !important;
+    /* align-items: center !important; 
+    padding-bottom: 0px !important; */
+  }
+  .div-3{
+    
+    margin-top: 30px !important;
+    margin-left: 20px !important;
+  }
+  .div-4{
+    margin-top: 30px !important;
+    margin-left: 0px !important;
+  }
+   .div-5{
+    /* margin-top: 30px !important; */
+    margin-left: 20px !important;
+  }
+  .h-2{
+    font-size: 30px !important;
+
+  }
+  .h-3{
+        margin-top: 40px !important;
+    margin-bottom: 40px !important;
+  }
+  .c-6{
+    padding: 0px !important;
+  }
+  .c-6 h1{
+    font-size: 25px !important ; 
+    margin: 0px !important;
+  }
+  .c-6 p{
+    padding: 0px !important;
+    margin: 0px !important;
+  }
+  .c-7{
+    padding: 0px !important;
+  }
+  .c-8{
+    display: flex !important;
+    width: 70% !important;
+    /* margin: 0px !important; */
+  }
+  @media (min-width: 100px) {
+  .nav-1{
+    padding: 0px !important;
+    margin: 0px !important;
+  }
+  .c-1 {
+    flex-direction: column !important;
+    padding: 0px !important;
+    /* align-items: center !important; */
+  }
+  .c-1 img{ 
+    margin-top: 30px;
+    margin-left: 0px !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 0px !important;
+  }
+  .p-1{
+    font-size: 22px !important;
+    margin-top: 50px !important;
+  }
+  .c-1 p{
+    padding-right: 10px !important; 
+    margin-top: 20px !important;
+    font-size: 13px !important;
+    /* padding: 0px !important; */
+  }
+  .c-1 .col{
+    padding: 0px !important;
+  }
+  .c-1 button{
+    margin-bottom: 10px !important ;
+    margin-left: 30px !important;
+  }
+  .a-1{
+    margin: 0px !important;
+    flex-direction: column !important; 
+      align-items: center !important;
+  }
+  .a-1 button{
+    margin-left: 45px !important;
+  }
+  .a-1 h3{
+    font-size: 15px !important;
+    font-weight: bold !important;
+  }
+  .a-1 p{
+    font-size: 10px !important;
+   
+  }
+  .a-2{
+    padding: 0px !important;
+  }
+  .c-2{
+    flex-direction: column !important;
+    margin-left: 0px !important;
+    padding: 0px !important;
+  }
+  .div{
+    margin: 0px !important;
+    margin-top: 10px !important;
+    /* margin-left: 50px !important;
+    margin-top: 40px !important; */
+  }
+  
+  .c-3{
+    flex-direction: column !important;
+    margin-left: 0px !important;
+    align-items: center !important;
+  }
+   .c-3 .card{
+    width: 100% !important;
+    text-align: center !important;
+    
+  }
+  .div-1{
+    margin-left: 0px !important;
+    /* margin-top: 40px !important; */
+  }
+  .w-1{
+    padding: 0px !important;
+  }
+  .c-4{
+    flex-direction: column !important;
+    margin-left: 0px !important;
+    margin-right: 10px !important;
+    /* align-items: center !important; */ 
+    padding-bottom: 0px !important;
+  }
+  .c-4 img{
+    margin-top: 30px !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0px !important;
+    /* margin-right:50px !important ; */
+  }
+  #output{
+    margin: 0px !important;
+    padding-top: 30px !important;
+    width: 100% !important;
+  }
+  .works{
+    padding-bottom: 10px !important;
+  }
+  .cho{
+    padding: 0px !important;
+    padding-top: 25px !important;
+  }
+  .cho div{
+    margin-left: 2px !important;
+  }
+  .c-5{
+    flex-direction: column-reverse !important;
+    /* margin-left: 0px !important;
+    margin-right: 10px !important;
+    /* align-items: center !important; 
+    padding-bottom: 0px !important; */
+  }
+  .div-3{
+    
+    margin-top: 30px !important;
+    margin-left: 20px !important;
+  }
+  .div-3 h3{
+    font-size: 15px !important;
+  }
+  .div-3 p{
+    font-size: 14px !important;
+  }
+  .div-4{
+    margin-top: 30px !important;
+    margin-left: 0px !important;
+  }
+   .div-5{
+    /* margin-top: 30px !important; */
+    margin-left: 20px !important;
+  }
+  .h-2{
+    font-size: 20px !important;
+
+  }
+  .c1{
+    padding: 0px !important;
+  }
+  .h-3{
+        margin-top: 40px !important;
+    margin-bottom: 40px !important;
+  }
+  .c-6{
+    padding: 0px !important;
+  }
+  .c-6 h1{
+    font-size: 20px !important ; 
+    margin: 0px !important;
+  }
+  .c-6 p{
+    padding: 0px !important;
+    margin: 0px !important;
+    font-size: 10px !important;
+    margin-bottom: 20px !important;
+  }
+  .c-7{
+    padding: 0px !important;
+  }
+  .c-8{
+    display: flex !important;
+    width: 75% !important;
+    /* margin: 0px !important; */
+    /* margin: 0px !important; */
+  }
+  .c-8 button{
+    padding: 0px !important;
+    padding-left: 2px !important;
+    padding-right:  2px !important; 
+    margin-left: 3px !important;
+    /* font-size: 5px !important; */
+  }
+  .d1{
+    padding: 0px !important;
+    font-size: 10px !important;
+  }
+  .d2{
+    padding: 0px !important;
+  }
+  .d3{
+    padding: 0px !important;
+  }
+  .f1{
+    font-size: 15px !important;
+  }
+  .c-9{
+    flex-direction: column !important;
+   
+  
+  }
+  .c-9 .card-body{
+    padding: 0px !important;
+  }
+  .c-9 h3{
+    /* padding: 0px !important; */
+    margin: 0px !important;
+    font-size: 18px !important;
+    margin-bottom: 20px !important;
+  }
+  .c-9 p{
+    /* padding: 0px !important; */
+    margin: 0px !important;
+    font-size: 14px !important;
+    margin-bottom: 20px !important;
+  }
+  .c-10{
+    flex-direction: column !important;
+  }
+  .c-10 .card-body{
+    padding: 0px !important;
+  }
+  .c-10 h3{
+    /* padding: 0px !important; */
+    /* margin: 0px !important; */
+    font-size: 20px !important;
+    font-weight: bold !important;
+    font-style: oblique !important;
+    /* margin-bottom: 20px !important; */
+  }
+  .c-10 p{
+    /* padding: 0px !important; */
+    /* margin: 0px !important; */
+    font-size: 18px !important;
+    /* margin-bottom: 20px !important; */
+  }
+  .c-11{
+    padding: 0px !important;
+    padding-bottom: 40px !important;
+    padding-left: 10px !important;
+    padding-right:  10px !important;
+  }
+  .l1{
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 2px !important;
+  }
+  .l1 h1{
+    font-size: 20px !important; 
+    text-align: center !important;
+  }
+  .l1 i{
+    margin-top: 0px !important;
+
+  }
+  .c-12 p{
+    font-size: 14px !important; 
+    padding: 0px !important;
+  }
+  .f1{
+    flex-direction: column !important;
+    gap: 30px !important;
+  }
+  .f1 a{
+    font-size: 22px !important;
+  }
+  .f1 ul{
+    padding: 0px !important;
+  }
+  .f2{
+    padding: 0px !important;
+  }
+  .f2 p{
+    font-size: 12px !important;
+    /* width: 100% !important; */
+
+  }
+  .f2 div{
+    width: 100% !important;
+  }
+  .f2 form{
+    flex-direction: column !important;
+  }
+  .f2 button{
+    width: 50% !important;
+    margin-top: 10px !important;
+  }
+  .f3{
+    flex-direction: column !important;
+    gap: 20px !important;
+  }
+  .f3 ul{
+    padding: 0px !important;
+  }
+  .footer-2{
+    flex-direction: column !important;
+  }
+  .footer-2 ul{
+    padding: 0px !important;
+    gap: 10px !important;
+    
+  }
+  .footer-2 ul li a{
+    font-size: 10px !important;
+  }
+
+}
 }
